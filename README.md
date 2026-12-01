@@ -6,7 +6,8 @@ This year was special, our whole way of coding, solving problems completely chan
 
 This is one of the reasons challenges like this are important, more than ever! It lets us become creative again and do something that some of us enjoy the most - thinking of clever and smart solutions and see those solutions become from idea to reality.
 
-> :note: Professionally, I have not written a line of code till July and this is my way of getting back into it.
+> [!IMPORTANT]
+> Professionally, I have not written a line of code till July and this is my way of getting back into it.
 >
 > For the sake of the challenge, and fair treatment against others whom also implement their own solutions for AoC, I have not used any AI tools to analyze, design or implement my solutions.
 >
@@ -20,7 +21,8 @@ If the need for an external library (such as `Polars`) is needed, to simplify a 
 
 The idea I have is to keep it as pure as possible. If it will help me however, I will adapt them into the library and I will use them on the future dates as well.
 
-> :note: I am using `uv` to structure the repo, but it may not needed if no libraries will be needed.
+> [!NOTE]
+> I am using `uv` to structure the repo, but it may not needed if no libraries will be needed.
 
 ## Repo Structure
 
@@ -30,4 +32,5 @@ Inside the explanation, I document my train of thought and the results I have.
 
 At the end of each file, I am listing the album I am listening to that day, so if you want to follow through, please do!
 
-> :note: You can find the [problems](https://adventofcode.com/) directly here, from the source!
+> [!TIP]
+> You can find the [problems](https://adventofcode.com/) directly here, from the source!

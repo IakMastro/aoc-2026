@@ -17,7 +17,8 @@ From the test input, I should see the results of: `76,57,43`.
 
 Afterwards, we need to find the product of the ids. For the test id it should be: `186276`.
 
-> :note: I have found the correct ids but the order is different. I do not know if it will
+> [!WARNING]
+> I have found the correct ids but the order is different. I do not know if it will
 
 ## Part 2
 
