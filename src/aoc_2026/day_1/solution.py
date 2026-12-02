@@ -22,7 +22,7 @@ def multiply_common_ids(ids, reverse=False):
 
 
 if __name__ == "__main__":
-    input_data = read_input("src/aoc_2026/day_1/input.txt")
+    input_data = [int(i) for i in read_input("src/aoc_2026/day_1/input.txt")]
     most_common_product = multiply_common_ids(input_data, True)
     print(most_common_product)
 
